@@ -1,0 +1,14 @@
+.avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.avatar-container {
+  text-align: center;
+  margin-top: -75px;
+  margin-bottom: 20px;
+}

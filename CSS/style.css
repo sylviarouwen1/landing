@@ -1,0 +1,49 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@300;400;700&display=swap");
+
+/* Components */
+@import url("components/container.css");
+@import url("components/avatar.css");
+@import url("components/banner.css");
+@import url("components/button.css");
+@import url("components/card.css");
+
+/* Global styles */
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  margin: 0;
+  background-color: #F5F0EB;
+  color: #505050;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Utilities */
+.text-center {
+  text-align: center;
+}
+
+.mt-md {
+  margin-top: 40px;
+}
+
+.mt-lg {
+  margin-top: 60px;
+}
+
+.mb-md {
+  margin-bottom: 30px;
+}
+
+.section-title {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
